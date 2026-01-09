@@ -19,7 +19,7 @@ Functional simulation of the Mead-Mahowald silicon retina implementing four-laye
 
 ## Files
 
-- `silicon_retina.py` - Main model implementation (~200 lines)
+- `silicon_retina.py` - Main model implementation
 - `parameter_sweep.py` - Systematic parameter analysis and performance metrics
 
 ## Requirements
